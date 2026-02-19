@@ -23,3 +23,5 @@ Achieved high validation accuracy on the dataset for character classification.
 - Deploy model using FastAPI
 - Docker containerization
 - Build web interface for predictions
+## Model Performance
+Validation Accuracy: 92%
